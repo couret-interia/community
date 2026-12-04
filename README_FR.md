@@ -27,7 +27,7 @@ C’est l’endroit pour poser des questions, proposer des idées, partager des 
 - ✉️ **Contact privé** → <https://couret-interia.fr/contact>
 
 > Besoin d’une vue d’ensemble du projet ?
-> Visitez la **Proof Gallery** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
+> Visitez la **Historical archive — withdrawn as proof** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
 
 ---
 
@@ -56,9 +56,9 @@ Nous appliquons activement notre code de conduite ; tout manquement peut être s
 
 ---
 
-### 📎 Proof Gallery
+### 📎 Historical archive — withdrawn as proof
 
-Retrouvez la **Proof Gallery** (framework, audits, artifacts) dans le projet principal :
+Retrouvez la **Historical archive — withdrawn as proof** (framework, audits, artifacts) dans le projet principal :
 **[`rh-analytic-framework-t1t4`](https://github.com/couret-interia/rh-analytic-framework-t1t4)**.
 
 ---
@@ -67,3 +67,12 @@ Retrouvez la **Proof Gallery** (framework, audits, artifacts) dans le projet pri
   <img src="https://img.shields.io/badge/licence-MIT-yellow.svg" alt="MIT">
   <img src="https://img.shields.io/badge/version-1.0.0-green.svg" alt="v1.0.0">
 </p>
+
+## Rapport qualité historique / Historical quality snapshot
+
+`quality_report.json` est un instantané versionné, sans workflow de régénération
+ni attestation du commit courant. Il ne valide aucune affirmation mathématique.
+The committed report is a historical snapshot, not a current CI result.
+
+Le cadre T1′–T4 est retiré comme preuve depuis le 13 octobre 2026.
+Voir le [statut et les errata](https://couret-interia.github.io/rh-analytic-framework-t1t4/).
