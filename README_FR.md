@@ -21,13 +21,12 @@ C’est l’endroit pour poser des questions, proposer des idées, partager des 
 
 - 💬 **Poser une question / ouvrir une discussion** → <https://github.com/couret-interia/community/discussions>
 - 💡 **Proposer une idée** → ouvrez une discussion dans *Ideas* ou créez une *Feature Request*.
-- 🧪 **Contribuer au code ou à la doc** → forkez `http://github.com/couret-interia/community`, soumettez une PR, ou consultez [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+- 🧪 **Contribuer au code ou à la doc** → forkez `https://github.com/couret-interia/community`, soumettez une PR, ou consultez [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - 🐞 **Signaler un bug (projet spécifique)** → <https://github.com/couret-interia/rh-analytic-framework-t1t4/issues/new/choose>
 - 🔐 **Signalement sécurité** → voir [SECURITY.md](./SECURITY.md).
 - ✉️ **Contact privé** → <https://couret-interia.fr/contact>
 
-> Besoin d’une vue d’ensemble du projet ?
-> Visitez la **Proof Gallery** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
+> Les résultats finis et leurs éditions archivées figurent dans [la liste des publications](CURRENT_STATUS.md).
 
 ---
 
@@ -56,10 +55,9 @@ Nous appliquons activement notre code de conduite ; tout manquement peut être s
 
 ---
 
-### 📎 Proof Gallery
+### Archive historique T1′–T4
 
-Retrouvez la **Proof Gallery** (framework, audits, artifacts) dans le projet principal :
-**[`rh-analytic-framework-t1t4`](https://github.com/couret-interia/rh-analytic-framework-t1t4)**.
+Le rectificatif d’octobre 2026 explique les erreurs de T2 et T3 et le retrait de la démonstration de RH. [Archive et rectificatifs](https://couret-interia.github.io/rh-analytic-framework-t1t4/).
 
 ---
 

@@ -6,7 +6,7 @@ We welcome all forms of contribution — from typo fixes to discussions, from da
 
 ## 🧭 Quick Start / Démarrage rapide
 
-1. **Fork** this repository → <http://github.com/couret-interia/community>
+1. **Fork** this repository → <https://github.com/couret-interia/community>
 2. **Create a branch**:
    `git checkout -b feature/my-improvement`
 3. **Commit your changes** with clear messages.
@@ -43,10 +43,9 @@ Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
 
 ---
 
-## 📎 Proof Gallery
+## Research references
 
-Explore the main proof framework and artifacts:
-**<https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html>**
+Use the [publication list](CURRENT_STATUS.md) to find versioned results. The historical T1′–T4 material has a separate [archive and errata](https://couret-interia.github.io/rh-analytic-framework-t1t4/).
 
 ---
 
