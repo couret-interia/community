@@ -27,7 +27,7 @@ C’est l’endroit pour poser des questions, proposer des idées, partager des 
 - ✉️ **Contact privé** → <https://couret-interia.fr/contact>
 
 > Besoin d’une vue d’ensemble du projet ?
-> Visitez la **Proof Gallery** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
+> Consultez les **archives historiques T1′–T4** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
 
 ---
 
@@ -48,6 +48,8 @@ Nous appliquons activement notre code de conduite ; tout manquement peut être s
 
 ---
 
+Le [rapport qualité](quality_report.json) est un instantané historique. Les contrôles documentaires actuels s’exécutent dans GitHub Actions.
+
 ## 👥 Contact & Liens
 
 - 🌐 **Organisation** → <https://github.com/couret-interia>
@@ -56,9 +58,9 @@ Nous appliquons activement notre code de conduite ; tout manquement peut être s
 
 ---
 
-### 📎 Proof Gallery
+### 📎 Archives historiques T1′–T4
 
-Retrouvez la **Proof Gallery** (framework, audits, artifacts) dans le projet principal :
+L’argument historique T1′–T4 a été retiré comme preuve de l’hypothèse de Riemann. Le dépôt conserve les documents et consigne le retrait.
 **[`rh-analytic-framework-t1t4`](https://github.com/couret-interia/rh-analytic-framework-t1t4)**.
 
 ---

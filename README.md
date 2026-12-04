@@ -30,7 +30,7 @@ It’s the place to ask questions, propose ideas, share experiments, and collabo
 - ✉️ **Private contact** → <https://couret-interia.fr/contact>
 
 > Need a quick overview of the project?
-> Visit the **Proof Gallery** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (journal PDFs, audit reports, dependency graph, arXiv tarball link).
+> Visit the **historical T1′–T4 archive** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (journal PDFs, audit reports, dependency graph, arXiv tarball link).
 
 ---
 
@@ -48,6 +48,7 @@ We enforce our code of conduct; violations can be reported confidentially via `h
 - **License** → **MIT** (code) — see [LICENSE](./LICENSE)
 - **Citation** → **CITATION.cff** support (centralized across projects)
 - **Reproducibility** → CI-friendly, with **manifests** (SHA-256) and **open data** where possible.
+- **Quality report** → [Historical snapshot](quality_report.json). Current documentation checks run in GitHub Actions.
 
 ---
 
@@ -59,9 +60,9 @@ We enforce our code of conduct; violations can be reported confidentially via `h
 
 ---
 
-### 📎 Proof Gallery
+### 📎 Historical T1′–T4 archive
 
-Explore the **Proof Gallery** (framework, audits, artifacts) in the main project:
+The historical T1′–T4 argument was withdrawn as a proof of the Riemann hypothesis. The archive preserves the earlier documents and records the withdrawal:
 **[`rh-analytic-framework-t1t4`](https://github.com/couret-interia/rh-analytic-framework-t1t4)**.
 
 ---
