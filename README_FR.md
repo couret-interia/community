@@ -21,13 +21,13 @@ C’est l’endroit pour poser des questions, proposer des idées, partager des 
 
 - 💬 **Poser une question / ouvrir une discussion** → <https://github.com/couret-interia/community/discussions>
 - 💡 **Proposer une idée** → ouvrez une discussion dans *Ideas* ou créez une *Feature Request*.
-- 🧪 **Contribuer au code ou à la doc** → forkez `http://github.com/couret-interia/community`, soumettez une PR, ou consultez [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+- 🧪 **Contribuer au code ou à la doc** → forkez `https://github.com/couret-interia/community`, soumettez une PR, ou consultez [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - 🐞 **Signaler un bug (projet spécifique)** → <https://github.com/couret-interia/rh-analytic-framework-t1t4/issues/new/choose>
 - 🔐 **Signalement sécurité** → voir [SECURITY.md](./SECURITY.md).
-- ✉️ **Contact privé** → <https://couret-interia.fr/contact>
+- ✉️ **Contact privé** → temporairement indisponible ; rétablissement en cours.
 
 > Besoin d’une vue d’ensemble du projet ?
-> Consultez les **archives historiques T1′–T4** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
+> Consultez les **archives historiques T1′–T4, retirées comme preuve** → <https://couret-interia.github.io/rh-analytic-framework-t1t4/> (PDF des journaux, rapports d’audit, carte des dépendances, tarball arXiv).
 
 ---
 
@@ -36,7 +36,7 @@ C’est l’endroit pour poser des questions, proposer des idées, partager des 
 Nous nous engageons à offrir un espace inclusif et bienveillant.
 Merci de lire notre [Code de Conduite](./CODE_OF_CONDUCT_FR.md) avant de participer.
 
-Nous appliquons activement notre code de conduite ; tout manquement peut être signalé de manière confidentielle via `https://couret-interia.fr/contact` ou par un ticket privé.
+Nous appliquons activement notre code de conduite. Le canal de signalement privé est temporairement indisponible. Ne publiez pas de détails confidentiels dans les tickets ou discussions publics.
 
 ---
 
@@ -48,19 +48,17 @@ Nous appliquons activement notre code de conduite ; tout manquement peut être s
 
 ---
 
-Le [rapport qualité](quality_report.json) est un instantané historique. Les contrôles documentaires actuels s’exécutent dans GitHub Actions.
-
 ## 👥 Contact & Liens
 
 - 🌐 **Organisation** → <https://github.com/couret-interia>
 - 💬 **Forum communauté** → <https://github.com/couret-interia/community/discussions>
-- ✉️ **Formulaire privé** → <https://couret-interia.fr/contact>
+- ✉️ **Formulaire privé** → temporairement indisponible ; rétablissement en cours.
 
 ---
 
 ### 📎 Archives historiques T1′–T4
 
-L’argument historique T1′–T4 a été retiré comme preuve de l’hypothèse de Riemann. Le dépôt conserve les documents et consigne le retrait.
+L’argument T1′–T4 a été retiré comme preuve de l’hypothèse de Riemann. Le dépôt principal conserve le cadre, les audits et les documents :
 **[`rh-analytic-framework-t1t4`](https://github.com/couret-interia/rh-analytic-framework-t1t4)**.
 
 ---
@@ -69,3 +67,12 @@ L’argument historique T1′–T4 a été retiré comme preuve de l’hypothès
   <img src="https://img.shields.io/badge/licence-MIT-yellow.svg" alt="MIT">
   <img src="https://img.shields.io/badge/version-1.0.0-green.svg" alt="v1.0.0">
 </p>
+
+## Rapport qualité historique / Historical quality snapshot
+
+`quality_report.json` est un instantané versionné, sans workflow de régénération
+ni attestation du commit courant. Il ne valide aucune affirmation mathématique.
+The committed report is a historical snapshot, not a current CI result.
+
+Le cadre T1′–T4 est retiré comme preuve depuis le 13 octobre 2026.
+Voir le [statut et les errata](https://couret-interia.github.io/rh-analytic-framework-t1t4/).

@@ -24,13 +24,13 @@ It’s the place to ask questions, propose ideas, share experiments, and collabo
 - 💬 **Ask questions / start a discussion** → <https://github.com/couret-interia/community/discussions>
   Share ideas, ask questions, propose improvements, or showcase your experiments.
 - 💡 **Propose an idea / Feature request** → open a new topic under **Ideas** or **Feature request**
-- 🧪 **Contribute code or docs** → fork `http://github.com/couret-interia/community`, open a PR, or explore [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+- 🧪 **Contribute code or docs** → fork `https://github.com/couret-interia/community`, open a PR, or explore [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - 🐞 **Report a bug (project-specific)** → <https://github.com/couret-interia/rh-analytic-framework-t1t4/issues/new/choose>
 - 🔐 **Security issues** → please see [SECURITY.md](./SECURITY.md).
-- ✉️ **Private contact** → <https://couret-interia.fr/contact>
+- ✉️ **Private contact** → temporarily unavailable; restoration in progress.
 
 > Need a quick overview of the project?
-> Visit the **historical T1′–T4 archive** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (journal PDFs, audit reports, dependency graph, arXiv tarball link).
+> Visit the **Historical archive — withdrawn as proof** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (journal PDFs, audit reports, dependency graph, arXiv tarball link).
 
 ---
 
@@ -39,7 +39,7 @@ It’s the place to ask questions, propose ideas, share experiments, and collabo
 We foster a welcoming, inclusive, and professional environment.
 Please review our [Code of Conduct](./CODE_OF_CONDUCT.md) before participating.
 
-We enforce our code of conduct; violations can be reported confidentially via `https://couret-interia.fr/contact` or by opening a private ticket.
+We enforce our code of conduct. The private reporting channel is temporarily unavailable. Do not post confidential incident details in public issues or discussions.
 
 ---
 
@@ -48,7 +48,6 @@ We enforce our code of conduct; violations can be reported confidentially via `h
 - **License** → **MIT** (code) — see [LICENSE](./LICENSE)
 - **Citation** → **CITATION.cff** support (centralized across projects)
 - **Reproducibility** → CI-friendly, with **manifests** (SHA-256) and **open data** where possible.
-- **Quality report** → [Historical snapshot](quality_report.json). Current documentation checks run in GitHub Actions.
 
 ---
 
@@ -56,13 +55,13 @@ We enforce our code of conduct; violations can be reported confidentially via `h
 
 - 🌐 **Organization** → <https://github.com/couret-interia>
 - 💬 **Community forum** → <https://github.com/couret-interia/community/discussions>
-- ✉️ **Private form** → <https://couret-interia.fr/contact>
+- ✉️ **Private form** → temporarily unavailable; restoration in progress.
 
 ---
 
-### 📎 Historical T1′–T4 archive
+### 📎 Historical archive — withdrawn as proof
 
-The historical T1′–T4 argument was withdrawn as a proof of the Riemann hypothesis. The archive preserves the earlier documents and records the withdrawal:
+Explore the **Historical archive — withdrawn as proof** (framework, audits, artifacts) in the main project:
 **[`rh-analytic-framework-t1t4`](https://github.com/couret-interia/rh-analytic-framework-t1t4)**.
 
 ---
@@ -71,3 +70,12 @@ The historical T1′–T4 argument was withdrawn as a proof of the Riemann hypot
   <img src="https://img.shields.io/badge/licence-MIT-yellow.svg" alt="MIT">
   <img src="https://img.shields.io/badge/version-1.0.0-green.svg" alt="v1.0.0">
 </p>
+
+## Rapport qualité historique / Historical quality snapshot
+
+`quality_report.json` est un instantané versionné, sans workflow de régénération
+ni attestation du commit courant. Il ne valide aucune affirmation mathématique.
+The committed report is a historical snapshot, not a current CI result.
+
+Le cadre T1′–T4 est retiré comme preuve depuis le 13 octobre 2026.
+Voir le [statut et les errata](https://couret-interia.github.io/rh-analytic-framework-t1t4/).

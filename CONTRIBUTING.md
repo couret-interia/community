@@ -43,9 +43,10 @@ Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
 
 ---
 
-## 📎 Proof Gallery
+## 📎 Historical archive — withdrawn as proof
 
-Explore the main proof framework and artifacts:
+The historical T1′–T4 argument was withdrawn as a proof of RH on 13 October 2026.
+Consult its status and errata alongside the preserved artifacts:
 **<https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html>**
 
 ---

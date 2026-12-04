@@ -36,7 +36,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at [INSERT CONTACT METHOD]. All complaints will be reviewed and investigated promptly and fairly.
+The private reporting channel for abusive, harassing, or otherwise unacceptable behavior is temporarily unavailable. Do not post confidential details in public issues or discussions. Once a verified private channel is restored, reports received by the community leaders responsible for enforcement will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

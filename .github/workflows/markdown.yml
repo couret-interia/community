@@ -1,15 +1,18 @@
-name: Community documentation
+name: Markdown Lint
 
-on: [push, pull_request]
-
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 
 jobs:
-  docs:
+  lint:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - uses: DavidAnson/markdownlint-cli2-action@b4c9feab76d8025d1e83c653fa3990936df0e6c8 # v16
-      - name: Validate the historical report format
+      - name: Validate historical quality report JSON
         run: python3 -m json.tool quality_report.json > /dev/null
