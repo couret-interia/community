@@ -21,7 +21,7 @@ C’est l’endroit pour poser des questions, proposer des idées, partager des 
 
 - 💬 **Poser une question / ouvrir une discussion** → <https://github.com/couret-interia/community/discussions>
 - 💡 **Proposer une idée** → ouvrez une discussion dans *Ideas* ou créez une *Feature Request*.
-- 🧪 **Contribuer au code ou à la doc** → forkez `http://github.com/couret-interia/community`, soumettez une PR, ou consultez [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+- 🧪 **Contribuer au code ou à la doc** → forkez `https://github.com/couret-interia/community`, soumettez une PR, ou consultez [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - 🐞 **Signaler un bug (projet spécifique)** → <https://github.com/couret-interia/rh-analytic-framework-t1t4/issues/new/choose>
 - 🔐 **Signalement sécurité** → voir [SECURITY.md](./SECURITY.md).
 - ✉️ **Contact privé** → temporairement indisponible ; rétablissement en cours.
