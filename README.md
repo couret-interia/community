@@ -27,7 +27,6 @@ It’s the place to ask questions, propose ideas, share experiments, and collabo
 - 🧪 **Contribute code or docs** → fork `https://github.com/couret-interia/community`, open a PR, or explore [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - 🐞 **Report a bug (project-specific)** → <https://github.com/couret-interia/rh-analytic-framework-t1t4/issues/new/choose>
 - 🔐 **Security issues** → please see [SECURITY.md](./SECURITY.md).
-- ✉️ **Private contact** → temporarily unavailable; restoration in progress.
 
 > Need a quick overview of the project?
 > Visit the **Historical archive — withdrawn as proof** → `https://couret-interia.github.io/rh-analytic-framework-t1t4/index.html` (journal PDFs, audit reports, dependency graph, arXiv tarball link).
@@ -55,7 +54,7 @@ We enforce our code of conduct. The private reporting channel is temporarily una
 
 - 🌐 **Organization** → <https://github.com/couret-interia>
 - 💬 **Community forum** → <https://github.com/couret-interia/community/discussions>
-- ✉️ **Private form** → temporarily unavailable; restoration in progress.
+- ✉️ **General contact** → [Couret–Unification contact form](https://www.couretunification.fr/contact/).
 
 ---
 

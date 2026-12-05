@@ -6,3 +6,9 @@ contact_links:
   - name: ❓ Questions / FR
     url: https://github.com/couret-interia/community/discussions/new?category=general
     about: Posez une question ou ouvrez une discussion en français.
+  - name: Security / Sécurité
+    url: https://github.com/couret-interia/community/blob/main/SECURITY.md
+    about: Read the private reporting instructions for vulnerabilities / Consulter la procédure de signalement.
+  - name: General contact / Contact général
+    url: https://www.couretunification.fr/contact/
+    about: Reach the project for general enquiries / Écrire au projet pour une demande générale.
