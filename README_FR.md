@@ -75,3 +75,7 @@ The committed report is a historical snapshot, not a current CI result.
 
 Le cadre T1′–T4 est retiré comme preuve depuis le 13 octobre 2026.
 Voir le [statut et les errata](https://couret-interia.github.io/rh-analytic-framework-t1t4/).
+
+## Proposer un projet scientifique à CONFIANCE
+
+CONFIANCE propose un appui d’ingénierie logicielle et d’expérimentation avec l’IA, sans facturation pour les projets retenus. Les essais servent aussi à éprouver FCI Unified. Le périmètre, les livrables, les droits, les crédits, les données et la confidentialité sont convenus par écrit. [Lire l’offre et proposer une question non confidentielle](https://www.couretunification.fr/societe-confiance/#ingenierie-scientifique). Les discussions GitHub restent ouvertes aux exemples publics et aux retours reproductibles.
